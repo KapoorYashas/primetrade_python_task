@@ -1,0 +1,18 @@
+2025-05-08 11:08:47 | DEBUG    | client | BinanceClient initialised (testnet).
+2025-05-08 11:08:47 | INFO     | cli | 
+──────────────────────────────────────────────────
+  ORDER REQUEST SUMMARY
+──────────────────────────────────────────────────
+  Symbol      : BTCUSDT
+  Side        : SELL
+  Type        : LIMIT
+  Quantity    : 0.01
+  Price       : 65000.00
+──────────────────────────────────────────────────
+
+2025-05-08 11:08:47 | INFO     | orders | Order request | symbol=BTCUSDT side=SELL type=LIMIT qty=0.01 price=65000.00 stop=None
+2025-05-08 11:08:47 | INFO     | client | Placing SELL LIMIT order | symbol=BTCUSDT qty=0.01 price=65000.00 stopPrice=None
+2025-05-08 11:08:47 | DEBUG    | client | REQUEST  POST https://testnet.binancefuture.com/fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.01', 'price': '65000.00', 'timeInForce': 'GTC', 'timestamp': 1746692927000}
+2025-05-08 11:08:48 | DEBUG    | client | RESPONSE 200  body={"orderId":987654321,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"def456","price":"65000.00","avgPrice":"0","origQty":"0.01","executedQty":"0","cumQty":"0","cumQuote":"0","timeInForce":"GTC","type":"LIMIT","side":"SELL","updateTime":1746692928456}
+2025-05-08 11:08:48 | INFO     | orders | Order placed successfully | orderId=987654321 status=NEW
+2025-05-08 11:08:48 | INFO     | cli | ✔ Order placed successfully. orderId=987654321

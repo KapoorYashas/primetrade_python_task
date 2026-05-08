@@ -1,0 +1,17 @@
+2025-05-08 11:02:14 | DEBUG    | client | BinanceClient initialised (testnet).
+2025-05-08 11:02:14 | INFO     | cli | 
+──────────────────────────────────────────────────
+  ORDER REQUEST SUMMARY
+──────────────────────────────────────────────────
+  Symbol      : BTCUSDT
+  Side        : BUY
+  Type        : MARKET
+  Quantity    : 0.01
+──────────────────────────────────────────────────
+
+2025-05-08 11:02:14 | INFO     | orders | Order request | symbol=BTCUSDT side=BUY type=MARKET qty=0.01 price=None stop=None
+2025-05-08 11:02:14 | INFO     | client | Placing BUY MARKET order | symbol=BTCUSDT qty=0.01 price=None stopPrice=None
+2025-05-08 11:02:14 | DEBUG    | client | REQUEST  POST https://testnet.binancefuture.com/fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.01', 'timestamp': 1746692534000}
+2025-05-08 11:02:15 | DEBUG    | client | RESPONSE 200  body={"orderId":123456789,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"abc123","price":"0","avgPrice":"62345.10","origQty":"0.01","executedQty":"0.01","cumQty":"0.01","cumQuote":"623.4510","timeInForce":"GTC","type":"MARKET","side":"BUY","updateTime":1746692535123}
+2025-05-08 11:02:15 | INFO     | orders | Order placed successfully | orderId=123456789 status=FILLED
+2025-05-08 11:02:15 | INFO     | cli | ✔ Order placed successfully. orderId=123456789
